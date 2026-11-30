@@ -1,0 +1,8 @@
+#!ipxe
+
+set base-url https://stable.release.flatcar-linux.net/amd64-usr/current
+set cloud-config-url ${cloud_config_url}
+
+kernel $${base-url}/flatcar_production_pxe.vmlinuz cloud-config-url=$${cloud-config-url} sshkey-b64=${ssh_public_key_b64} FQDN=${fqdn}
+initrd $${base-url}/flatcar_production_pxe_image.cpio.gz
+boot

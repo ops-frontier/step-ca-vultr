@@ -1,0 +1,25 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+terraform.tfvars
+.env
+.DS_Store
+
+# CA private material and generated configuration
+*.crt
+*.pem
+*.key
+*.key.*
+*.csr
+*.srl
+*.p12
+*.pfx
+*.jwk
+*.jwe
+ca.json
+*_password
+secrets/
+ca-data/
+step-ca/step/

@@ -1,0 +1,6 @@
+region               = "ewr"
+plan                 = "vc2-2c-4gb"
+fqdn                 = "ca.example.com"
+ssh_public_key       = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAA... user@host"
+ssh_allowed_ipv4_cidr = "203.0.113.10/32"
+cloud_config_url     = "https://raw.githubusercontent.com/ops-frontier/step-ca-vultr/<commit-sha>/scripts/flatcar-cloud-config-bootstrap.sh"
